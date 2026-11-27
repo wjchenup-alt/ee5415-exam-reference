@@ -239,7 +239,7 @@ AI_MODEL=deepseek-chat
 
 - `.\gradlew.bat clean assembleDebug testDebugUnitTest` → **BUILD SUCCESSFUL**；
 - JUnit：`BmiCalculatorTest` 5 个测试全部通过；
-- 主页输入 170/65/30/男 → BMI 22.49 / Normal；
+- **主流程实测**：主页输入 170/65/30/男 → 保存 → 报告页 22.49 / Normal → 历史页出现 `2026-11-27` 的 22.49 记录（SharedPreferences + SQLite 写入成功）；
 - 报告页显示 BMI、分类、输入摘要、AI 未配置错误、分享/复制；
 - 历史页：空状态 → “Add sample data” 生成 6 条 → RecyclerView 倒序 + Canvas 折线图（分类着色）+ 删除/清空对话框；
 - 设置页：中文/English 切换、深色模式、清空历史、关于；
