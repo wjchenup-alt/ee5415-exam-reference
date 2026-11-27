@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ============================================================================
+  colors-night.xml（深色模式覆盖）
+  ============================================================================
+  Android 在深色模式下会优先加载 values-night/ 下的同名资源；
+  这里把图表线和分类色换成更亮的版本，保证深色背景上的对比度。
+  ============================================================================
+-->
+<resources>
+    <!-- 深色模式页面底色 -->
+    <color name="screen_background">#121417</color>
+
+    <!-- 深色背景上用更亮的蓝，折线更清楚 -->
+    <color name="chart_line">#64B5F6</color>
+    <color name="chart_fill">#3364B5F6</color>
+    <color name="chart_grid">#3A4654</color>
+    <color name="chart_text">#C7D2DE</color>
+
+    <color name="category_underweight">#FFB74D</color>
+    <color name="category_normal">#66BB6A</color>
+    <color name="category_overweight">#FFA726</color>
+    <color name="category_obese">#EF5350</color>
+
+    <color name="text_muted">#AAB7C4</color>
+</resources>

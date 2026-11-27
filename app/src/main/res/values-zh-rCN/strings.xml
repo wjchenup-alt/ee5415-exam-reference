@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ============================================================================
+  strings.xml（中文，values-zh-rCN）
+  ============================================================================
+  资源名必须与 values/strings.xml 完全一致；AppCompat 切换语言后，
+  Android 会自动从这里取中文文案。
+  注意：占位符 %1$s / %1$.2f 的序号和类型也要与英文版一致，否则运行时会崩溃。
+  ============================================================================
+-->
+<resources>
+    <!-- ==================== 通用 ==================== -->
+    <string name="app_name">EE5415 考试参考</string>
+    <string name="app_subtitle">Java + XML 开卷考试基础参考</string>
+    <string name="navigate_up">返回</string>
+    <string name="dialog_ok">确定</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="error_invalid_number">数字格式不正确</string>
+
+    <!-- ==================== 菜单 ==================== -->
+    <string name="menu_settings">设置</string>
+    <string name="menu_about">关于</string>
+    <string name="menu_language">语言</string>
+    <string name="menu_language_en">English</string>
+    <string name="menu_language_zh">中文（简体）</string>
+    <string name="menu_history">历史</string>
+    <string name="menu_basics">基础演示</string>
+
+    <!-- ==================== 主页 / BMI 表单 ==================== -->
+    <string name="main_title">BMI 计算器</string>
+    <string name="main_subtitle">表单 · 校验 · SharedPreferences · SQLite</string>
+    <string name="label_height">身高（cm）</string>
+    <string name="label_weight">体重（kg）</string>
+    <string name="label_age">年龄（岁）</string>
+    <string name="label_gender">性别</string>
+    <string name="gender_male">男</string>
+    <string name="gender_female">女</string>
+    <string name="error_height_range">请输入 50 – 250 cm</string>
+    <string name="error_weight_range">请输入 10 – 300 kg</string>
+    <string name="error_age_range">请输入 1 – 120 岁</string>
+    <string name="error_gender_required">请选择性别</string>
+    <string name="preview_title">实时预览</string>
+    <string name="preview_placeholder">—</string>
+    <string name="preview_bmi_format">BMI %1$.2f</string>
+    <string name="button_report">查看 BMI 报告</string>
+    <string name="button_history">查看历史</string>
+    <string name="button_basics">基础控件 / Intent 演示</string>
+    <string name="autofill_hint">上次保存的输入已自动回填。</string>
+    <string name="save_hint">保存时会按天向 SQLite 写入一条记录。</string>
+    <string name="toast_saved">已保存到历史记录</string>
+    <string name="toast_save_failed">保存失败：%1$s</string>
+
+    <!-- ==================== 分类 ==================== -->
+    <string name="category_underweight">偏瘦</string>
+    <string name="category_normal">正常</string>
+    <string name="category_overweight">超重</string>
+    <string name="category_obese">肥胖</string>
+
+    <!-- ==================== 报告页 ==================== -->
+    <string name="report_title">BMI 报告</string>
+    <string name="report_your_bmi">你的 BMI</string>
+    <string name="report_inputs">输入数据</string>
+    <string name="report_input_format">%1$.0f cm · %2$.1f kg · %3$d 岁 · %4$s</string>
+    <string name="report_saved_note">该结果已保存到历史记录。</string>
+    <string name="ai_title">AI 健康建议</string>
+    <string name="ai_loading">正在生成建议…</string>
+    <string name="ai_retry">重试</string>
+    <string name="ai_not_configured">AI 未配置。把 secrets.properties.example 复制为 secrets.properties，填入 API Key 后重新构建。</string>
+    <string name="ai_error_network">网络错误，请检查网络后重试。</string>
+    <string name="ai_error_auth">鉴权失败，请检查 API Key。</string>
+    <string name="ai_error_rate_limit">请求过于频繁，请稍后再试。</string>
+    <string name="ai_error_server">服务器错误，请稍后再试。</string>
+    <string name="ai_error_empty">AI 返回了空内容。</string>
+    <string name="ai_error_unknown">AI 调用失败：%1$s</string>
+    <string name="ai_disclaimer">AI 建议仅供参考，不能替代医生诊断。</string>
+    <string name="button_share">分享</string>
+    <string name="button_copy">复制</string>
+    <string name="copy_done">已复制到剪贴板</string>
+    <string name="share_chooser">分享 BMI 结果</string>
+    <string name="share_text_format">我的 BMI 是 %1$.2f（%2$s）。%3$s</string>
+
+    <!-- ==================== 历史页 ==================== -->
+    <string name="history_title">BMI 历史</string>
+    <string name="history_sample">填充示例数据</string>
+    <string name="history_clear">清空全部</string>
+    <string name="history_empty">暂无记录</string>
+    <string name="history_empty_hint">先在主页保存一条 BMI 记录。</string>
+    <string name="history_record_count">%1$d 条记录</string>
+    <string name="history_delete">删除</string>
+    <string name="history_delete_title">删除这条记录？</string>
+    <string name="history_delete_message">将删除 %1$s 的记录。</string>
+    <string name="history_clear_title">清空全部历史？</string>
+    <string name="history_clear_message">所有 BMI 记录都会被删除。</string>
+    <string name="history_sample_added">示例数据已添加</string>
+    <string name="history_cleared">历史已清空</string>
+    <string name="history_deleted">记录已删除</string>
+    <string name="record_detail_format">%1$.1f kg · %2$.0f cm</string>
+    <string name="chart_title">BMI 趋势</string>
+    <string name="chart_empty">—</string>
+    <string name="chart_hint">点“填充示例数据”查看折线图。</string>
+
+    <!-- ==================== 基础演示页 ==================== -->
+    <string name="basics_title">XML 与交互演示</string>
+    <string name="basics_intro">每张卡片对应一个 Android 基础知识点，详细中文注释见对应的 Java 文件。</string>
+    <string name="basics_section_input">1. 输入框 + 按钮</string>
+    <string name="basics_input_hint">输入一些文字</string>
+    <string name="basics_input_button">显示文字</string>
+    <string name="basics_input_default">你好 Android</string>
+    <string name="basics_section_widgets">2. 常用控件</string>
+    <string name="basics_checkbox">复选框</string>
+    <string name="basics_switch">开关</string>
+    <string name="basics_spinner_label">下拉框</string>
+    <string name="basics_seekbar_label">拖动条</string>
+    <string name="basics_rating_label">评分条</string>
+    <string name="basics_selection_format">复选框 %1$s · 开关 %2$s</string>
+    <string name="basics_on">开</string>
+    <string name="basics_off">关</string>
+    <string name="basics_seek_format">拖动条：%1$d</string>
+    <string name="basics_rating_format">评分：%1$.1f</string>
+    <string name="basics_section_dialogs">3. 对话框与提示</string>
+    <string name="basics_alert_dialog">确认对话框</string>
+    <string name="basics_date_dialog">日期选择</string>
+    <string name="basics_toast">Toast 提示</string>
+    <string name="basics_snackbar">Snackbar</string>
+    <string name="basics_dialog_title">确认对话框</string>
+    <string name="basics_dialog_message">这是一个带“确定 / 取消”的 AlertDialog。</string>
+    <string name="basics_date_title">选择日期</string>
+    <string name="basics_date_format">选择的日期：%1$s</string>
+    <string name="basics_toast_message">这是一个 Toast</string>
+    <string name="basics_snackbar_message">这是一个 Snackbar</string>
+    <string name="basics_section_intent">4. Intent 跳转</string>
+    <string name="basics_open_url">用浏览器打开网页</string>
+    <string name="basics_share">分享文字</string>
+    <string name="basics_second_activity">打开 SecondActivity 并返回结果</string>
+    <string name="basics_result_placeholder">SecondActivity 返回的结果会显示在这里。</string>
+    <string name="basics_result_format">返回结果：%1$s</string>
+    <string name="basics_share_text">EE5415 考试参考 —— Java/XML 安卓基础。</string>
+    <string name="basics_section_permission">5. 运行时权限</string>
+    <string name="basics_request_permission">申请通知权限</string>
+    <string name="basics_permission_granted">通知权限已授予</string>
+    <string name="basics_permission_denied">通知权限被拒绝</string>
+    <string name="basics_permission_not_needed">Android 13 以下不需要运行时申请通知权限</string>
+    <string name="second_title">SecondActivity</string>
+    <string name="second_received_format">收到：%1$s</string>
+    <string name="second_hint">修改文字后点“确定”，内容会返回给 BasicsActivity。</string>
+    <string name="second_send">确定</string>
+    <string name="second_cancel">取消</string>
+
+    <!-- ==================== 设置页 ==================== -->
+    <string name="settings_title">设置</string>
+    <string name="settings_language">语言</string>
+    <string name="language_english">English</string>
+    <string name="language_chinese">中文（简体）</string>
+    <string name="settings_language_note">使用 AppCompat 按应用语言设置，切换后 Activity 会自动重建。</string>
+    <string name="settings_theme">主题</string>
+    <string name="settings_dark">深色模式</string>
+    <string name="settings_clear_data">清空历史</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_version_format">版本 %1$s</string>
+    <string name="settings_clear_title">清空历史？</string>
+    <string name="settings_clear_message">所有 BMI 记录将被删除，且不可恢复。</string>
+    <string name="settings_cleared">历史已清空</string>
+    <string name="settings_about_title">关于</string>
+    <string name="settings_about_message">EE5415 考试参考 App。\nJava 17 + XML Views + Material Components。\n仅供学习与开卷参考。</string>
+</resources>

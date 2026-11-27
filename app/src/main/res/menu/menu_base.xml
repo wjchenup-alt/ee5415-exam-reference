@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ============================================================================
+  menu_base.xml —— 所有页面共用的溢出菜单（由 BaseActivity 加载）
+  ============================================================================
+  知识点：
+    * <item> 的 showAsAction="never" 表示放进右上角 ⋮ 溢出菜单；
+    * 子菜单 <menu> 演示语言切换；
+    * 菜单项 id 在 Java 里通过 R.id.action_xxx 判断。
+  ============================================================================
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_language"
+        android:title="@string/menu_language"
+        app:showAsAction="never">
+        <menu>
+            <item
+                android:id="@+id/action_language_en"
+                android:title="@string/menu_language_en" />
+            <item
+                android:id="@+id/action_language_zh"
+                android:title="@string/menu_language_zh" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_settings"
+        android:title="@string/menu_settings"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_about"
+        android:title="@string/menu_about"
+        app:showAsAction="never" />
+</menu>

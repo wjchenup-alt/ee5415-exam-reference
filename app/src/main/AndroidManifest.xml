@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ============================================================================
+  AndroidManifest.xml —— 应用的“身份证”
+  ============================================================================
+  知识点：
+    * 每个 Activity 都必须在这里注册，否则 startActivity 会崩溃；
+    * android:exported：有 launcher intent-filter 的 Activity 必须为 true；
+      只在应用内部打开的页面写成 false 更安全；
+    * INTERNET 是普通权限，只需声明，不需要运行时申请；
+    * POST_NOTIFICATIONS 是 Android 13 (API 33) 的运行时权限，
+      BasicsActivity 里用 ActivityResult API 申请；
+    * AppLocalesMetadataHolderService：AppCompat 在 Android 12 及以下
+      保存“按应用语言”选择的服务；API 33+ 由系统 per-app language 处理。
+  ============================================================================
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 网络请求（AI 建议接口） -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Android 13+ 的通知运行时权限（BasicsActivity 演示申请） -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".ExamApp"
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ExamReference">
+
+        <!-- 主页：表单 + 实时预览 + 保存 -->
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 报告页：接收 Intent extras -->
+        <activity
+            android:name=".ui.ReportActivity"
+            android:exported="false"
+            android:label="@string/report_title"
+            android:parentActivityName=".ui.MainActivity" />
+
+        <!-- 历史页：RecyclerView + SQLite + 折线图 -->
+        <activity
+            android:name=".ui.HistoryActivity"
+            android:exported="false"
+            android:label="@string/history_title"
+            android:parentActivityName=".ui.MainActivity" />
+
+        <!-- 基础演示页 -->
+        <activity
+            android:name=".ui.BasicsActivity"
+            android:exported="false"
+            android:label="@string/basics_title"
+            android:parentActivityName=".ui.MainActivity" />
+
+        <!-- 第二个 Activity：演示 startActivityForResult / ActivityResult -->
+        <activity
+            android:name=".ui.SecondActivity"
+            android:exported="false"
+            android:label="@string/second_title" />
+
+        <!-- 设置页：语言 / 深色模式 / 清空数据 -->
+        <activity
+            android:name=".ui.SettingsActivity"
+            android:exported="false"
+            android:label="@string/settings_title"
+            android:parentActivityName=".ui.MainActivity" />
+
+        <!-- AppCompat per-app locale 的本地存储服务（API 24~32） -->
+        <service
+            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data
+                android:name="autoStoreLocales"
+                android:value="true" />
+        </service>
+    </application>
+</manifest>

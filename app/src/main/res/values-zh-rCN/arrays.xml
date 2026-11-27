@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Spinner 选项数组（中文）。资源名必须与 values/arrays.xml 一致。 -->
+<resources>
+    <string-array name="basics_spinner_items">
+        <item>选项 A</item>
+        <item>选项 B</item>
+        <item>选项 C</item>
+    </string-array>
+</resources>

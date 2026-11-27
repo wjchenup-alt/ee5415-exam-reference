@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ============================================================================
+  themes.xml
+  ============================================================================
+  知识点：
+    * AppCompatActivity 必须使用 AppCompat/MaterialComponents 主题，
+      否则运行时会崩溃：You need to use a Theme.AppCompat theme。
+    * 父主题用 Theme.MaterialComponents.DayNight.DarkActionBar：
+         - DayNight：跟随系统深色模式，也可以在代码里 setDefaultNightMode 强制切换；
+         - DarkActionBar：自带顶部 ActionBar，溢出菜单（⋮）会自动出现，
+           不需要在每个布局里手写 Toolbar，考试写起来最快。
+    * 机房 Empty Views Activity 模板可能默认用 Material3 主题；
+      本工程用 MaterialComponents 主题，控件（MaterialButton/TextInputLayout/
+      MaterialCardView 等）都兼容，两种主题选一种即可。
+  ============================================================================
+-->
+<resources>
+    <style name="Theme.ExamReference" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorPrimaryVariant">@color/brand_primary_dark</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorSecondary">@color/brand_accent</item>
+        <item name="colorSecondaryVariant">@color/brand_accent</item>
+        <item name="colorOnSecondary">@color/on_primary</item>
+
+        <!-- 顶部状态栏与 ActionBar 同色，白色图标 -->
+        <item name="android:statusBarColor">@color/brand_primary_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

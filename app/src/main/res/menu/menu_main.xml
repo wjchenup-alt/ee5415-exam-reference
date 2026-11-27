@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ============================================================================
+  menu_main.xml —— 主页额外菜单项
+  ============================================================================
+  BaseActivity 会先加载 menu_base.xml（语言/设置/关于），
+  主页再叠加本文件的“历史/基础演示”两项。
+  ============================================================================
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_history"
+        android:title="@string/menu_history"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_basics"
+        android:title="@string/menu_basics"
+        app:showAsAction="never" />
+</menu>

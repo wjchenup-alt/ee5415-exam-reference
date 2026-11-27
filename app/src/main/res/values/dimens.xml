@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  常用尺寸集中管理：改一处即可统一调整所有页面的间距。
+-->
+<resources>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_s">8dp</dimen>
+    <dimen name="space_m">12dp</dimen>
+    <dimen name="space_l">16dp</dimen>
+    <dimen name="space_xl">24dp</dimen>
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="chart_height">220dp</dimen>
+    <dimen name="bmi_value_size">40sp</dimen>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Spinner 的选项数组（英文默认，中文见 values-zh-rCN/arrays.xml）。 -->
+<resources>
+    <string-array name="basics_spinner_items">
+        <item>Option A</item>
+        <item>Option B</item>
+        <item>Option C</item>
+    </string-array>
+</resources>

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ============================================================================
+  strings.xml（默认语言：英文）
+  ============================================================================
+  知识点：
+    * Android 所有用户可见文本都应放在 strings.xml，方便国际化；
+    * 中文翻译在 values-zh-rCN/strings.xml，资源名必须完全一致；
+    * 带占位符的字符串用 %1$s / %1$.2f / %1$d 这种带序号的形式，
+      这样翻译时调整语序也不会出错；
+    * 单引号要写成 \'，& 要写成 &amp;，否则 AAPT 会报错。
+  ============================================================================
+-->
+<resources>
+    <!-- ==================== 通用 ==================== -->
+    <string name="app_name">EE5415 Exam Reference</string>
+    <string name="app_subtitle">Java + XML basics for the open-book exam</string>
+    <string name="navigate_up">Navigate up</string>
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="error_invalid_number">Invalid number</string>
+
+    <!-- ==================== 菜单 ==================== -->
+    <string name="menu_settings">Settings</string>
+    <string name="menu_about">About</string>
+    <string name="menu_language">Language</string>
+    <string name="menu_language_en">English</string>
+    <string name="menu_language_zh">中文（简体）</string>
+    <string name="menu_history">History</string>
+    <string name="menu_basics">Basics</string>
+
+    <!-- ==================== 主页 / BMI 表单 ==================== -->
+    <string name="main_title">BMI calculator</string>
+    <string name="main_subtitle">Form · validation · SharedPreferences · SQLite</string>
+    <string name="label_height">Height (cm)</string>
+    <string name="label_weight">Weight (kg)</string>
+    <string name="label_age">Age (years)</string>
+    <string name="label_gender">Gender</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="error_height_range">Enter 50 – 250 cm</string>
+    <string name="error_weight_range">Enter 10 – 300 kg</string>
+    <string name="error_age_range">Enter 1 – 120 years</string>
+    <string name="error_gender_required">Select a gender</string>
+    <string name="preview_title">Live preview</string>
+    <string name="preview_placeholder">—</string>
+    <string name="preview_bmi_format">BMI %1$.2f</string>
+    <string name="button_report">See BMI report</string>
+    <string name="button_history">View history</string>
+    <string name="button_basics">XML / Intent playground</string>
+    <string name="autofill_hint">The last saved input is restored automatically.</string>
+    <string name="save_hint">Saving writes one record per day into SQLite.</string>
+    <string name="toast_saved">Saved to history</string>
+    <string name="toast_save_failed">Could not save: %1$s</string>
+
+    <!-- ==================== 分类 ==================== -->
+    <string name="category_underweight">Underweight</string>
+    <string name="category_normal">Normal</string>
+    <string name="category_overweight">Overweight</string>
+    <string name="category_obese">Obese</string>
+
+    <!-- ==================== 报告页 ==================== -->
+    <string name="report_title">BMI report</string>
+    <string name="report_your_bmi">Your BMI</string>
+    <string name="report_inputs">Inputs</string>
+    <string name="report_input_format">%1$.0f cm · %2$.1f kg · %3$d years · %4$s</string>
+    <string name="report_saved_note">This result was saved to history.</string>
+    <string name="ai_title">AI health suggestion</string>
+    <string name="ai_loading">Generating suggestion…</string>
+    <string name="ai_retry">Retry</string>
+    <string name="ai_not_configured">AI is not configured. Copy secrets.properties.example to secrets.properties, add an API key, then rebuild.</string>
+    <string name="ai_error_network">Network error. Check the Internet connection and retry.</string>
+    <string name="ai_error_auth">Authentication failed. Check the API key.</string>
+    <string name="ai_error_rate_limit">Rate limit reached. Try again later.</string>
+    <string name="ai_error_server">Server error. Try again later.</string>
+    <string name="ai_error_empty">The AI returned an empty response.</string>
+    <string name="ai_error_unknown">AI call failed: %1$s</string>
+    <string name="ai_disclaimer">AI advice is for reference only and is not medical advice.</string>
+    <string name="button_share">Share</string>
+    <string name="button_copy">Copy</string>
+    <string name="copy_done">Copied to clipboard</string>
+    <string name="share_chooser">Share BMI result</string>
+    <string name="share_text_format">My BMI is %1$.2f (%2$s). %3$s</string>
+
+    <!-- ==================== 历史页 ==================== -->
+    <string name="history_title">BMI history</string>
+    <string name="history_sample">Add sample data</string>
+    <string name="history_clear">Clear all</string>
+    <string name="history_empty">No records yet</string>
+    <string name="history_empty_hint">Save a BMI result on the main screen first.</string>
+    <string name="history_record_count">%1$d records</string>
+    <string name="history_delete">Delete</string>
+    <string name="history_delete_title">Delete this record?</string>
+    <string name="history_delete_message">The record for %1$s will be removed.</string>
+    <string name="history_clear_title">Clear all history?</string>
+    <string name="history_clear_message">All BMI records will be deleted.</string>
+    <string name="history_sample_added">Sample data added</string>
+    <string name="history_cleared">History cleared</string>
+    <string name="history_deleted">Record deleted</string>
+    <string name="record_detail_format">%1$.1f kg · %2$.0f cm</string>
+    <string name="chart_title">BMI trend</string>
+    <string name="chart_empty">—</string>
+    <string name="chart_hint">Tap “Add sample data” to see the chart.</string>
+
+    <!-- ==================== 基础演示页 ==================== -->
+    <string name="basics_title">XML &amp; interaction playground</string>
+    <string name="basics_intro">Each card shows one basic Android topic. Detailed Chinese comments are in the matching Java file.</string>
+    <string name="basics_section_input">1. EditText + Button</string>
+    <string name="basics_input_hint">Type something</string>
+    <string name="basics_input_button">Show text</string>
+    <string name="basics_input_default">Hello Android</string>
+    <string name="basics_section_widgets">2. Common widgets</string>
+    <string name="basics_checkbox">CheckBox</string>
+    <string name="basics_switch">Switch</string>
+    <string name="basics_spinner_label">Spinner</string>
+    <string name="basics_seekbar_label">SeekBar</string>
+    <string name="basics_rating_label">RatingBar</string>
+    <string name="basics_selection_format">CheckBox %1$s · Switch %2$s</string>
+    <string name="basics_on">ON</string>
+    <string name="basics_off">OFF</string>
+    <string name="basics_seek_format">SeekBar: %1$d</string>
+    <string name="basics_rating_format">Rating: %1$.1f</string>
+    <string name="basics_section_dialogs">3. Dialogs and messages</string>
+    <string name="basics_alert_dialog">AlertDialog</string>
+    <string name="basics_date_dialog">DatePickerDialog</string>
+    <string name="basics_toast">Toast</string>
+    <string name="basics_snackbar">Snackbar</string>
+    <string name="basics_dialog_title">AlertDialog</string>
+    <string name="basics_dialog_message">This is a basic AlertDialog with OK / Cancel.</string>
+    <string name="basics_date_title">Pick a date</string>
+    <string name="basics_date_format">Selected date: %1$s</string>
+    <string name="basics_toast_message">This is a Toast</string>
+    <string name="basics_snackbar_message">This is a Snackbar</string>
+    <string name="basics_section_intent">4. Intents</string>
+    <string name="basics_open_url">Open URL in browser</string>
+    <string name="basics_share">Share text</string>
+    <string name="basics_second_activity">Open SecondActivity for result</string>
+    <string name="basics_result_placeholder">The result from SecondActivity will appear here.</string>
+    <string name="basics_result_format">Returned: %1$s</string>
+    <string name="basics_share_text">EE5415 exam reference — Android basics in Java/XML.</string>
+    <string name="basics_section_permission">5. Runtime permission</string>
+    <string name="basics_request_permission">Request notification permission</string>
+    <string name="basics_permission_granted">Notification permission granted</string>
+    <string name="basics_permission_denied">Notification permission denied</string>
+    <string name="basics_permission_not_needed">No runtime permission is needed below Android 13</string>
+    <string name="second_title">SecondActivity</string>
+    <string name="second_received_format">Received: %1$s</string>
+    <string name="second_hint">Edit the text and press OK; the text is returned to BasicsActivity.</string>
+    <string name="second_send">OK</string>
+    <string name="second_cancel">Cancel</string>
+
+    <!-- ==================== 设置页 ==================== -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="language_english">English</string>
+    <string name="language_chinese">中文（简体）</string>
+    <string name="settings_language_note">Uses AppCompat per-app locales; activities recreate automatically.</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_dark">Dark mode</string>
+    <string name="settings_clear_data">Clear history</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version_format">Version %1$s</string>
+    <string name="settings_clear_title">Clear history?</string>
+    <string name="settings_clear_message">All BMI records will be deleted. This cannot be undone.</string>
+    <string name="settings_cleared">History cleared</string>
+    <string name="settings_about_title">About</string>
+    <string name="settings_about_message">EE5415 exam reference app.\nJava 17 + XML Views + Material Components.\nFor study and open-book reference only.</string>
+</resources>
